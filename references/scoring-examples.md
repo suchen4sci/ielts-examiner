@@ -22,8 +22,9 @@
      - **3.2 词汇怎么更丰富**（融入地道 collocation 与自然俚语）
      - **3.3 怎么说得更口语化**（去掉书面感/中式直译，贴近母语者聊天）
 4. **四、表达突破**
-   - **4.1 通用高频表达（10 个）**：每道题都能高频用到的地道替换（如替代 `I think`、`like`、`good`、`important` 等），必含俚语与 collocation。
-   - **4.2 本轮话题表达（10 个）**：紧扣本轮实际考到的话题，精选 10 个最提分的地道俚语与 collocation。
+   - **4.1 通用高频表达（10 个）**：从本轮回答中找可迁移到其他题目的替换。
+   - **4.2 本轮话题表达（10 个）**：从本轮回答中找符合该话题的搭配与自然口语，可含俚语。
+   - 两组逐条写「位置｜本轮原话｜建议说法（英文）｜整句中文翻译｜为什么这样换」。原话必须能在本轮考生转写中连续定位，保留原有中英混说；建议说法保留原意，并说明新表达对应原句的哪一层意思。原句已经准确时，注明是同义变体。证据不足时按实际条数给出。
    - **下轮复练任务**：1 道本轮原题 + 1 个可回听自检的标准。
 
 ---
@@ -108,34 +109,18 @@
 
 #### 四、表达突破
 
-##### 4.1 通用高频表达（10 个 · 每道题都能用）
+以下仅展示行格式，原话取自上文的虚构作答。正式报告两组各按本轮证据填写。
 
-| # | 替代平淡词 | 地道高分替换 | 类型 | 中文意思与用法 |
-| :---: | :--- | :--- | :---: | :--- |
-| 1 | `I think` | **I reckon / From where I stand** | 口语/习语 | 我觉得 / 在我看来 |
-| 2 | `I like` | **I'm really into / I have a soft spot for** | 搭配/习语 | 我特别迷 / 我对……情有独钟 |
-| 3 | `I support / like` | **I'm all in favor of** | 固定搭配 | 我完全赞成（Part 3 表态极好用） |
-| 4 | `very important` | **play a huge role in / be a game-changer** | 搭配/俚语 | 起巨大作用 / 彻底改变局面的东西 |
-| 5 | `very good` | **top-notch / spot-on** | 地道俚语 | 一流的 / 恰到好处的 |
-| 6 | `very popular` | **all the rage / a massive hit** | 俚语/搭配 | 风靡一时 / 超级火爆 |
-| 7 | `very tired` | **completely drained / worn out** | 搭配/口语 | 精疲力竭、电量耗尽 |
-| 8 | `relax` | **unwind / recharge my batteries** | 动词/习语 | 放松一下 / 给自己充充电 |
-| 9 | `advantage` | **the biggest perk / a major upside** | 口语搭配 | 最大的好处 / 核心优势 |
-| 10 | `actually / really` | **to be brutally honest / come to think of it** | 口语衔接 | 说句大实话 / 仔细一想 |
+##### 4.1 通用高频表达
 
-##### 4.2 本轮话题表达（10 个 · 体育与观赛）
+| 位置 | 本轮原话 | 建议说法（英文） | 整句中文翻译 | 为什么这样换 |
+|---|---|---|---|---|
+| P3 线上观赛 | I think it is very convenient. | The biggest perk is that I can watch from home. | 最大的好处是我可以在家看比赛。 | 用 the biggest perk is that 引出具体好处，说明方便在哪里。 |
 
-| # | 替代平淡词 | 地道高分替换 | 类型 | 中文意思与用法 |
-| :---: | :--- | :--- | :---: | :--- |
-| 1 | `exciting game` | **a real nail-biter** | 地道俚语 | 紧张刺激、让人捏把汗的比赛 |
-| 2 | `close score` | **neck and neck** | 地道习语 | 比分紧咬、难分伯仲 |
-| 3 | `decided at the end` | **come down to the wire / final shot** | 习语/搭配 | 一直僵持到最后一刻才分胜负 |
-| 4 | `good player` | **a clutch player** | 体育俚语 | 关键时刻不掉链子的大心脏球员 |
-| 5 | `stay calm` | **keep one's cool under pressure** | 固定搭配 | 高压之下保持冷静 |
-| 6 | `perform well` | **step up when it mattered most** | 动词搭配 | 关键时刻挺身而出 |
-| 7 | `many audience` | **a packed stadium / a huge crowd** | 固定搭配 | 座无虚席的球场 / 庞大的人群 |
-| 8 | `good atmosphere` | **the atmosphere was electric** | 固定搭配 | 现场气氛燃爆了 |
-| 9 | `cheer loudly` | **the crowd went wild** | 口语搭配 | 全场观众沸腾了 |
-| 10 | `watch on phone/TV` | **stream it live from the couch** | 口语搭配 | 窝在沙发上看直播 |
+##### 4.2 本轮话题表达
+
+| 位置 | 本轮原话 | 建议说法（英文） | 整句中文翻译 | 为什么这样换 |
+|---|---|---|---|---|
+| P2 球员表现 | He stayed calm and made the final shot. | He kept his cool and made the final shot. | 他稳住了心态，投进了最后一球。 | stayed calm 已经准确；kept his cool 是描述临场沉着的口语变体。 |
 
 > **下轮复练任务**：重答 P3 *"What are the advantages of watching sports online?"*，刻意用上 **至少 2 个通用表达（如 `I reckon` / `the biggest perk`）**，回听前 5 秒确认第一句就直奔好处。
