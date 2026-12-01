@@ -1,109 +1,141 @@
 # 评分报告格式与示例
 
-#### 第二条消息：估分与简评
+> **核心原则**：考完直接输出**一份**结构清晰、零废话、绝不重复炒冷饭的《雅思口语复盘报告》。
+> - **先肯定，再指问题**：先具体说明考生本轮哪里做得好，再指出最核心的短板。
+> - **中英对照 + 讲清原因**：不要只丢两段纯英文；每一处修改都要写清「把什么换成了什么」以及「为什么这样改更好」。
+> - 严禁编造原话、错误或停顿时长；无原生音频时发音固定写 `6.0（本次模考默认值）`。
+> - 评分参照 [IELTS 口语评估要点](https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf) 与 [公开分档描述](https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf)。
 
-按下面的顺序发送估分与简评。以下示例来自虚构模考，正式报告只引用本轮学生原话：
+---
 
-1. **综合估分**：全场完成且前三项都有依据时，给出四项平均分并说明包含发音默认值。提前结束时按已答部分评估，样本太少写“作答不足”。示例：**本次口语模考估分：6.0**（含发音默认值）。
-2. **流利度与连贯性**：给一个合并分数，分开点评。
-   - **流利度**：先写评语，再另起行写举例一、举例二。评语判断说话是否顺畅、能否展开；举例指出实际的重复起头、回头改说或重复内容，并给出具体练法。结合实际情况，可以建议开口前整理思路、反复运用话题词汇和表达。找词、组织理由和习惯性重复是可能原因，结合整场表现判断。
+## 固定 4 部分结构（严格按此标题输出）
 
-**示例（虚构作答）**
+1. **一、本次估分与总评**
+   - 综合估分（全场完成且前三项有依据时取四项均分；提前结束按已答部分评估）+ 四维分数表。
+   - **做得好的地方**（先肯定，引用真实细节）+ **主要短板**（直指最拉分的 1–2 点）。
+2. **二、本轮问题诊断**
+   - **2.1 原话改错**：合并同类错误，按严重度挑最致命的 **5–7 处**放入表格（`维度 & 位置` ｜ `你的原话 ✕` ｜ `问题在哪` ｜ `直接这样说 ✓`）。
+   - **2.2 语法问题**：必须写清 5 项——① **结论**（语法时态是丰富还是过于单一）；② **时态统计**（共多少句、分别用了几句什么时态及占比）；③ **存在问题**；④ **改进建议**；⑤ **本轮原话举例**（原话 → 升级改法 + 中文说明）。
+3. **三、你的回答怎么说到 7 分**
+   - 从本轮真实回答中挑最值得改的段落（不限于 Part 2），分别做 **3 段中英对照升级**，每段写清「原话（英+中）→ 升级版（英+中）→ 改了什么 & 为什么更好」：
+     - **3.1 时态与句式怎么升级**
+     - **3.2 词汇怎么更丰富**（融入地道 collocation 与自然俚语）
+     - **3.3 怎么说得更口语化**（去掉书面感/中式直译，贴近母语者聊天）
+4. **四、表达突破**
+   - **4.1 通用高频表达（10 个）**：每道题都能高频用到的地道替换（如替代 `I think`、`like`、`good`、`important` 等），必含俚语与 collocation。
+   - **4.2 本轮话题表达（10 个）**：紧扣本轮实际考到的话题，精选 10 个最提分的地道俚语与 collocation。
+   - **下轮复练任务**：1 道本轮原题 + 1 个可回听自检的标准。
 
-**1.1 流利度（与连贯性合评，6 分）**
+---
 
-- 评语：整体挺顺的，你已经能把一个想法展开讲上一段了。有几处你起了两次头，听起来有点断。下次挑一个讲过的话题，开口前先想好最想说的那一点，再试试看。
-- **举例一**　讲那场比赛时，你说“It was a, it was a close game.”，同一个开头重复了一次，可能是当时还在找“比分很接近”的表达。你可以先在心里想好要说比分接近，再开口说“It was a close game.”。平时也可以用 a close game 描述几场不同的比赛，练熟这个搭配，以后想表达这个意思时就更容易脱口而出。
-- **举例二**　说到在家看球，你说“It’s convenient. It’s very convenient because they don’t have to travel.”，你把 convenient 重复了一遍，才说出具体理由，可能是当时还在组织后面的内容。下次可以先想好一个理由，比如不用去球场，再说“It’s convenient because fans don’t have to travel.”。平时也可以换不同话题练习用 because 接具体理由，比如购物省时间、坐地铁不用找停车位，练熟之后就更容易把观点和理由连起来。
+## 完整输出示例（虚构模考，正式报告只引用学生本轮真实原话）
 
-   - **连贯性**：先写评语，再另起行写举例一、举例二。评语判断意思之间的关系和衔接是否清楚；举例说明学生哪一处表达的顺序或关系可以更清楚，并示范如何改。不要按连接词个数判分。
+### 雅思口语复盘报告
 
-**示例（虚构作答）**
+#### 一、本次估分与总评
 
-**1.2 连贯性（与流利度合评）**
+**综合估分：6.0**（含发音默认值）
 
-- 评语：你讲事情很有条理，我能跟上你的思路。说观点时，有时要听到后面才明白你的理由。把最想说的那一点往前放一放，会更好懂哦。
-- **举例一**　问你比赛中最难忘的一刻，你说“We won. After we found our seats, we watched the game. He scored with the final shot.”，从赢球跳回找座位，我听到最后才明白你想讲的是制胜球。下次先想想那一球为什么值得讲，再说“It came down to the final shot. He scored, and we won.”，听的人就能跟着你经历从胜负未定到赢球的那一刻。
-- **举例二**　问线上观赛有什么好处时，你说“I like it. For me, I watch games at home. Fans don’t have to travel to the stadium.”，前两句都讲个人喜好，最扣题的理由其实在最后。把它提到开头，说“Fans don’t have to travel to the stadium. That’s why I like watching games at home.”，这样先答了观众有什么好处，再讲自己，例子就有了用处。
+| 流利度与连贯性 | 词汇资源 | 语法多样性与准确性 | 发音 |
+| :---: | :---: | :---: | :---: |
+| **6.0** | **6.0** | **6.0** | **6.0**（默认值） |
 
-3. **词汇资源**：给分，先写评语，再另起行写举例一、举例二。评语判断词汇的丰富度、准确度、搭配和改述能力；举例指出具体用词，给出三至四种适合该话题的自然表达，积极拓展地道的 collocations（常用搭配）、习语和口语说法，逐条解释意思和适用情境。优先选择自然、好用且符合语境的表达，避免生硬堆砌。依据学生实际回答区分已知事实和可选择的表达；没有足够合适的说法时不必凑数。常用词准确可以保留，不用俚语本身不扣分。
+- **做得好的地方**：你敢于展开细节（比如主动提到和弟弟买票看球、在家看球省路程），观点清楚，整场没有冷场。
+- **主要短板**：离 **7.0** 主要卡在两点——① **词汇太泛**（反复用 `good`、`convenient`），缺少具体画面感；② **时态过于单一，讲过去经历容易漏变形**。
 
-**示例（虚构作答）**
+---
 
-**2 词汇资源（6 分）**
+#### 二、本轮问题诊断
 
-- 评语：你手里的词已经够把意思说清楚了。再往前一步，可以练练怎么把“好在哪里”说出来，这样别人更容易听出你自己的感受。
-- **举例一**　评价比赛时，你说“It was a good game.”，能听出你喜欢这场比赛。如果想把好在哪里讲得更具体，可以试试这些说法：
-  - **It was a close game.** 比分咬得很紧，胜负难料时用。
-  - **It was a nail-biter.** 比赛紧张得让人捏一把汗时用，口语里很形象。
-  - **It came down to the final shot.** 比赛直到最后一投才分出胜负时用，能把关键细节讲出来。
-  - **It was a thrilling game.** 想强调整场比赛扣人心弦、看得很过瘾时用。
-  
-  根据比赛实际发生的事选一句，再接一个细节，比如谁投进了最后一球，听的人就更能感受到当时的气氛。
-- **举例二**　说到投进制胜球的球员，你说“He’s a good player. He stayed calm and made the final shot.”，你欣赏的是他关键时刻的冷静，这比 good player 更具体。你可以试试下面的表达：
-  - **He kept his cool and made the final shot.** *Keep your cool* 表示面对压力时保持冷静。
-  - **He stayed composed under pressure.** *Stay composed under pressure* 强调在压力下沉着镇定。
-  - **He held his nerve and made the final shot.** *Hold your nerve* 表示在紧张的关键时刻稳住自己。
-  - **He stepped up when it mattered most.** *Step up* 表示关键时刻挺身而出、发挥作用，适合突出他的表现。
+##### 2.1 原话改错
 
-  这些说法可以帮助你讲清楚这位球员好在哪里。挑一两个跟自己的描述最贴近的练熟，再换个人物或场景试着用一用。
+| 维度 & 位置 | 你的原话 ✕ | 问题在哪 | 直接这样说 ✓ |
+| :--- | :--- | :--- | :--- |
+| **流利度 · P2** | *"It was a… it was a close game."* | 找词时重启句子，打断节奏 | 先想好搭配再开口：*"It was a **close game**."* |
+| **连贯性 · P3** | *"I like it. For me, I watch games at home. Fans don't have to travel."* | 问的是“线上观赛的好处”，前两句只讲个人喜好，理由放太晚 | 先答好处再带自己：*"**One big advantage is that** fans can skip the trip, which is why I watch at home."* |
+| **词汇 · P2** | *"It was a good game."* | `good` 太泛，没讲出“最后一球定胜负” | *"It **came down to the final shot**."* |
+| **词汇 · P3** | *"There are many audience at the stadium."* | `many audience` 搭配错误 | *"There's **a huge crowd** at the stadium."* |
+| **语法 · P2** | *"Last Sunday I go there and we buy two tickets."* | 讲上周的过去经历，动词漏了过去式 | *"Last Sunday I **went** there and we **bought** two tickets."* |
 
-4. **语法多样性与准确性**：给分，先写评语，再另起行写举例一、举例二。评语判断句式变化和语法正确程度。
-   - **举例一讲多样性**：统计本轮能判断时态的分句，写出各时态数量、总数和占比，引用实际句子并示范句式变化。跳过未说完的起句、照读题干和重复转写；样本少时只描述观察到的形式。时态占比不代表错误率。
-   - **举例二讲准确性**：引用实际错句，指出用错的词或结构，给出改句并解释原因。没发现明确语法错误就如实写。
+##### 2.2 语法问题
+- **结论**：本轮语法时态**过于单一**，且讲过去经历时存在动词未变形的问题。
+- **时态统计**：本轮 20 个可判断时态的分句中，一般现在时 **14 句（70%）**、一般过去时 **6 句（30%）**，没有用到现在完成时、过去进行时或条件复合句。
+- **存在问题**：不管说习惯、回忆过去还是做假设，几乎全靠简单现在时硬撑，拉低了语法多样性。
+- **改进建议**：讲过去经历前先在心里锁定两个过去式动词；遇到“如果/对比/从过去到现在的变化”，刻意用 `If...` 或 `have been...` 拉开时态层次。
+- **原话举例**：
+  - 原话：*"Fans watch games at home. They don't have to travel."*（两句全是一般现在时并列）
+  - 升级：*"**If** fans **stream** games at home, they **won't have to** commute, which **has made** online viewing super popular."*
+  - 中文对照：如果球迷在家看直播，就不用折腾通勤，这也让线上观赛变得非常火。（用条件从句 + 将来时 + 现在完成时，句式和时态层次立刻拉开）
 
-**示例（虚构作答）**
+---
 
-**3 语法多样性与准确性（6 分）**
+#### 三、你的回答怎么说到 7 分
 
-- 评语：你会用简单句把事情讲清楚，也能接上从句解释原因。讲过去的事时，动词偶尔还会跑回现在时；下次先把这一点练稳就好。
-- **举例一**　这场示范里，20 个能判断时态的分句中有 14 个用一般现在时（70%），6 个用一般过去时（30%）。你讲在家看球时说“Fans watch games at home. They don’t have to travel to the stadium.”，谈普遍情况用现在时很合适；想练一点句式变化，可以把这两句连成“If fans watch from home, they don’t have to travel to the stadium.”，用 if 把什么情况下能省去路程说清楚。
-- **举例二**　回忆上周看球时，你说“Last Sunday I go there with my brother and we buy two tickets.”，开头已经是上周了，go 和 buy 还留在原形。重讲前先想好那天做的两个动作 went 和 bought，再说“Last Sunday I went there with my brother and we bought two tickets.”，这样第二个动作也能跟上故事的时间。
+##### 3.1 时态与句式怎么升级（P2 · 难忘的比赛）
+- **你的原话**：
+  - 英文：*"Last Sunday I go there with my brother and we buy two tickets. We sit down and watch the game. He scores at the end and we win."*
+  - 中文：上周日我和弟弟去那儿买了两张票。我们坐下来看比赛。他最后进了球，我们赢了。
+- **升级版**：
+  - 英文：*"Last Sunday, my brother and I **went** to the arena after we **had been waiting** for that match all month. While we **were cheering** in the final seconds, our star player **sank** the winning shot — it's honestly the best game I'**ve ever seen**."*
+  - 中文：上周日，我和弟弟去了球馆，那场比赛我们整整等了一个月。就在最后几秒我们还在呐喊时，当家球星投进了制胜球——说实话这是我这辈子看过最爽的一场球。
+- **改了什么 & 为什么更好**：把一连串错误的现在时 `go / buy / sit / scores`，换成 **过去完成进行时 (`had been waiting`) + 过去进行时 (`were cheering`) + 一般过去时 (`sank`) + 现在完成时 (`have ever seen`)**，4 种时态自然串联，句式不再碎片化。
 
-5. **发音**：写“Pronunciation（发音）：6 分（本次模考默认值）”。
-6. **优先复练**：给出一道题和一个具体练习动作。示例：重答线上观赛的优势题，第一句就说出观众得到的一个好处。
+##### 3.2 词汇怎么更丰富（P2 · 评价比赛与球员）
+- **你的原话**：
+  - 英文：*"It was a good game. He is a good player. He stayed calm and made the final shot."*
+  - 中文：这是场好比赛。他是个好球员。他保持冷静投进了最后一球。
+- **升级版**：
+  - 英文：*"It was a real **nail-biter** that **came down to the final shot**. That guy is a **clutch player** — he **kept his cool under pressure** and **stepped up when it mattered most**."*
+  - 中文：那场球真是让人捏把汗，一直打到最后一投才分胜负。那哥们真是个大心脏球员——高压之下沉得住气，关键时刻站了出来。
+- **改了什么 & 为什么更好**：
+  1. `good game` → **a real nail-biter**（地道俚语，瞬间有紧张感）+ **came down to the final shot**（固定搭配）；
+  2. `good player` → **clutch player**（体育地道口语，大心脏球员）；
+  3. `stayed calm` → **kept his cool under pressure** + **stepped up when it mattered most**（高分 collocation，把“好在哪里”说透）。
 
-每项评语用带练老师的口吻直接对学生说整体表现、做得好的地方和可以提升的地方，鼓励要具体。具体题目、学生原话和统计数字放在举例中。
+##### 3.3 怎么说得更口语化（P3 · 线上观赛的好处）
+- **你的原话**：
+  - 英文：*"I think it is very convenient. Because people do not need to go to the stadium. And it is cheaper."*
+  - 中文：我觉得很方便。因为人们不需要去体育馆。而且更便宜。
+- **升级版**：
+  - 英文：*"**I reckon** the biggest perk is that you can **skip the whole commute** — no traffic, no crazy ticket prices. **Honestly**, watching from your couch just **hits different** when you're exhausted."*
+  - 中文：我觉得最大的好处就是省得折腾去现场——不用堵车，也不用花冤枉钱买高价票。说真的，累了一天窝在沙发上看球，感觉就是爽。
+- **改了什么 & 为什么更好**：
+  1. `I think` → **I reckon**（自然口语开头）；
+  2. 删掉生硬的 `Because... And...` 断句，改用 **no traffic, no crazy ticket prices** 这种母语者聊天节奏；
+  3. 加入 **Honestly** 和地道俚语 **hits different**（感觉完全不一样/特别带感），彻底摆脱背作文感。
 
-每个举例先交代题目，再引用足以看出问题的连续英文原话，自然地说明问题、改法和练习建议。只保留「举例一」「举例二」标签，每例用自然的语言说明；词汇拓展可在举例内分行列出表达。只有一个可靠例子时省略举例二。不要用省略号代替关键上下文；原话合适时，指出值得保留的说法并示范如何展开。
+---
 
-简评和详评都使用上述判断口径。有音频才评语速和停顿；只有转写时只描述可见的重启、重复和逻辑衔接，不凭一次卡顿定档。
+#### 四、表达突破
 
-评分参照 [IELTS 口语评估要点](https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf) 和 [公开分档描述](https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf)。
+##### 4.1 通用高频表达（10 个 · 每道题都能用）
 
-#### 第三条消息：详细分析报告
+| # | 替代平淡词 | 地道高分替换 | 类型 | 中文意思与用法 |
+| :---: | :--- | :--- | :---: | :--- |
+| 1 | `I think` | **I reckon / From where I stand** | 口语/习语 | 我觉得 / 在我看来 |
+| 2 | `I like` | **I'm really into / I have a soft spot for** | 搭配/习语 | 我特别迷 / 我对……情有独钟 |
+| 3 | `I support / like` | **I'm all in favor of** | 固定搭配 | 我完全赞成（Part 3 表态极好用） |
+| 4 | `very important` | **play a huge role in / be a game-changer** | 搭配/俚语 | 起巨大作用 / 彻底改变局面的东西 |
+| 5 | `very good` | **top-notch / spot-on** | 地道俚语 | 一流的 / 恰到好处的 |
+| 6 | `very popular` | **all the rage / a massive hit** | 俚语/搭配 | 风靡一时 / 超级火爆 |
+| 7 | `very tired` | **completely drained / worn out** | 搭配/口语 | 精疲力竭、电量耗尽 |
+| 8 | `relax` | **unwind / recharge my batteries** | 动词/习语 | 放松一下 / 给自己充充电 |
+| 9 | `advantage` | **the biggest perk / a major upside** | 口语搭配 | 最大的好处 / 核心优势 |
+| 10 | `actually / really` | **to be brutally honest / come to think of it** | 口语衔接 | 说句大实话 / 仔细一想 |
 
-1. **先挑问题。** 通读本轮所有已答部分，找出有原话支持的错误和可改进之处。同一问题反复出现合并成一项，按影响理解、偏离题意、反复出现的程度排序，讲最重要的约一半（奇数向上取整）。例如找出 14 项不同问题，就分析优先级最高的 7 项。没有足够证据时少写，不为凑数找错。
-2. **再分三张表。** 依次写连贯性、词汇、语法，每表内单独编号，一行只讲一个问题。引用尽量短，改句保留原意，解释一句话说清。若某维度没有值得优先修改的项，用一行写明实际依据。
-3. **最后给重答任务。** 选一道本轮原题，给一个具体动作和一个回听标准。短答太少时不编造口癖次数；Part 3 讨论群体时，检查个人例子有没有支撑一般观点。
+##### 4.2 本轮话题表达（10 个 · 体育与观赛）
 
-**发送示例：详细分析报告**（本例从 12 项不同问题中选 6 项。）
+| # | 替代平淡词 | 地道高分替换 | 类型 | 中文意思与用法 |
+| :---: | :--- | :--- | :---: | :--- |
+| 1 | `exciting game` | **a real nail-biter** | 地道俚语 | 紧张刺激、让人捏把汗的比赛 |
+| 2 | `close score` | **neck and neck** | 地道习语 | 比分紧咬、难分伯仲 |
+| 3 | `decided at the end` | **come down to the wire / final shot** | 习语/搭配 | 一直僵持到最后一刻才分胜负 |
+| 4 | `good player` | **a clutch player** | 体育俚语 | 关键时刻不掉链子的大心脏球员 |
+| 5 | `stay calm` | **keep one's cool under pressure** | 固定搭配 | 高压之下保持冷静 |
+| 6 | `perform well` | **step up when it mattered most** | 动词搭配 | 关键时刻挺身而出 |
+| 7 | `many audience` | **a packed stadium / a huge crowd** | 固定搭配 | 座无虚席的球场 / 庞大的人群 |
+| 8 | `good atmosphere` | **the atmosphere was electric** | 固定搭配 | 现场气氛燃爆了 |
+| 9 | `cheer loudly` | **the crowd went wild** | 口语搭配 | 全场观众沸腾了 |
+| 10 | `watch on phone/TV` | **stream it live from the couch** | 口语搭配 | 窝在沙发上看直播 |
 
-**1. 流利度与连贯性（合评）**
-
-分别写清哪里说得不顺、哪里意思没有接上；每条问题标明属于哪一面。
-
-| 编号 | 位置与原话 | 问题 | 建议说法与理由 |
-|---|---|---|---|
-| 1.1 | 流利度 · P2：“It was a… it was a close game.” | 在 close 前重新起句，转写无法确定停顿时长。 | 下次说到这里，可以直接讲最后那一球。听的人自然就明白比赛有多紧张。 |
-| 1.2 | 连贯性 · P3 优势题起句：“I like it. For me, I watch games at home.” | 问的是观众能得到什么好处，开头只给了个人喜好。 | “One advantage for fans is that they can skip the trip to the stadium.” 把你后面说的“不用跑一趟球场”挪到开头，下一句再讲你自己在家看球，就接得上了。 |
-| 1.3 | 流利度 · P3：“It’s convenient. It’s very convenient because they don’t have to travel.” | 连说两次 convenient，第二次仍没增加信息。 | “Fans don’t have to travel to the stadium.” 删掉重复评价，直接给理由。 |
-
-**2. 词汇资源**
-
-| 编号 | 位置与原话 | 问题 | 建议说法与理由 |
-|---|---|---|---|
-| 2.1 | P2：“It was a good game.” | good 用得对，但没有传达你后面讲的“最后一球才分胜负”。 | “It all came down to the final shot.” 用决定胜负的细节说明比赛为什么难忘。 |
-| 2.2 | P3：“There are many audience at the stadium.” | many audience 搭配有误。 | “There’s a big crowd at the stadium.” 想说现场人多用 a big crowd；想数人则用 spectators。 |
-
-**3. 语法多样性与准确性**
-
-多样性：本例的 20 个分句用了两种时态（一般现在时 70%，一般过去时 30%）。讨论观赛习惯时，你还用 because 从句说明了原因。
-
-| 编号 | 位置与原话 | 问题 | 建议说法与理由 |
-|---|---|---|---|
-| 3.1 | 准确性 · P2：“Last Sunday I go there with my brother and we buy two tickets.” | 同一段过去经历里，两个动词都用了原形。 | “Last Sunday I went there with my brother and we bought two tickets.” 去现场和买票都发生在上周日，两个动词都要改。 |
-
-**重答题：** “What are the advantages of watching sports events online?” 先用一句话回答观众能省去什么，再举个人例子。回听时只听第一句：别人能听出一条具体好处吗？
-
-两份报告发出后结束语音。若学生已经挂断，能取得本轮转写时，在原聊天补齐尚未发出的报告。
+> **下轮复练任务**：重答 P3 *"What are the advantages of watching sports online?"*，刻意用上 **至少 2 个通用表达（如 `I reckon` / `the biggest perk`）**，回听前 5 秒确认第一句就直奔好处。
